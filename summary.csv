@@ -1,13 +1,13 @@
 indicator,source,key,latest_date,latest_value,pct_rank,sign,history_from,chg_6m,chg_1y,chg_2y
-"LFS unemployment rate (16+, SA)",ONS MGSX,U,Aug 2026,4.6,0.215892,1,Feb 1971,-0.0974513,-0.0974513,0.047976
-Claimant count rate (SA),ONS CLA01 / BCJE,claimant_count,Oct 2026,4.46258,0.571001,1,Feb 1971,0.0343797,0.0538117,-0.0298954
-"Average actual weekly hours, full-time (SA)",ONS YBUY,avh,Aug 2026,36.6,0.845036,-1,Apr 1992,-0.101695,-0.0556901,0.0581114
-Vacancies per payrolled employee,ONS AP2Y / PAYE RTI,vacancies,Sep 2026,0.0227996,0.917808,-1,Aug 2014,0.0479452,0.0684932,0.383562
-"Private regular pay, 3m/3m annualised growth",ONS KAJ2,awe,Sep 2026,0.0412621,0.306962,-1,Jun 2000,-0.357595,-0.158228,0.174051
+"LFS unemployment rate (16+, SA)",ONS MGSX,U,Sep 2026,4.7,0.245509,1,Feb 1971,-0.0479042,-0.101796,0.0973054
+Claimant count rate (SA),ONS CLA01 / BCJE,claimant_count,Nov 2026,4.41823,0.555224,1,Feb 1971,0.0164179,0.0402985,-0.038806
+"Average actual weekly hours, full-time (SA)",ONS YBUY,avh,Sep 2026,36.4,0.929952,-1,Apr 1992,0.031401,0.031401,0.130435
+Vacancies per payrolled employee,ONS AP2Y / PAYE RTI,vacancies,Oct 2026,0.0232474,0.904762,-1,Aug 2014,0.0204082,0.0884354,0.210884
+"Private regular pay, 3m/3m annualised growth",ONS KAJ2,awe,Oct 2026,0.033176,0.48265,-1,Jun 2000,-0.18612,-0.0662461,0.378549
 "RF alternative employment rate, 16-64",RF (manual),rf_emp_rate,May 2025,0.746776,0.692308,-1,Aug 2014,0.230769,0.361538,0.607692
 Underemployment rate (NSA),ONS EMP16,underemployment,Aug 2026,8.08684,0.616162,1,Feb 2002,-0.0606061,0.020202,0.20202
 BoE Agents' recruitment difficulties score,Bank of England Agents' scores,boe,Nov 2026,-0.5,0.75,-1,Jul 1997,0.0512821,0.0512821,0.157051
 "DMP ease of hiring, net balance",Decision Maker Panel monthly,dmp,Nov 2026,-0.25006,0.826087,1,Oct 2021,-0.173913,-0.0434783,0.0217391
 Indeed job postings index,FRED IHLIDXNSAGB,indeed,Nov 2026,76.0289,0.794872,-1,Jun 2020,-0.025641,0.115385,0.230769
 BCC share of recruiters reporting difficulty,BCC QES/QRO (manual),bcc,Jun 2026,0.73,0.567568,-1,Jun 2017,-0.162162,0,0.135135
-"DFM tightness factor (unemployment-rate units, post-2000 history)",Model 2,factor_U_units,Nov 2026,4.89686,0.386997,1,Jan 2000,0.00309598,0.0247678,0.142415
+"DFM tightness factor (unemployment-rate units, post-2000 history)",Model 2,factor_U_units,Nov 2026,4.86609,0.377709,1,Jan 2000,-0.00928793,0.00928793,0.133127
